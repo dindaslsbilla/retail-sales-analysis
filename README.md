@@ -15,9 +15,8 @@ This project analyzes over 10,000 retail transactions to uncover sales trends, p
 3. Which regions contribute the most revenue?
 4. Who are the top customers?
 
-## Dashboard Preview
-
-[Masukkan screenshot dashboard]
+## Live Dashboard
+https://datastudio.google.com/reporting/4113b6c8-ace3-4e46-82d5-dcab1938af1c
 
 ## Key Insights
 - Q4 generated the highest sales.
@@ -26,4 +25,4 @@ This project analyzes over 10,000 retail transactions to uncover sales trends, p
 - Top 20% customers generated more than 60% of total sales.
 
 ## Author
-Dinda Salsabilla Nur Aliana
+Dinda Salsabilla Nur A
