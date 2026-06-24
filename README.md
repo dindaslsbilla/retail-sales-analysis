@@ -4,7 +4,6 @@
 This project analyzes over 10,000 retail transactions to uncover sales trends, profitability, customer behavior, and regional performance.
 
 ## Tools Used
-- Google Sheets
 - Microsoft Excel
 - Looker Studio
 - GitHub
